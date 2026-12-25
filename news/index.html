@@ -17,7 +17,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">ggsegGordon</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">2.0.2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">3.0.0</span>
       </span>
     </div>
 
@@ -48,8 +48,9 @@
     </div>
 
     <div class="section level2">
-<h2 class="page-header" data-toc-text="2.0.2" id="ggseggordon-202">ggsegGordon 2.0.2<a class="anchor" aria-label="anchor" href="#ggseggordon-202"></a></h2>
-<ul><li>Atlas 2D geometry migrated to the sf-optional <code>brain_polygons</code> format (<code>ggseg.formats</code> 0.0.3). The atlases now render without <code>sf</code> and its GDAL/GEOS/PROJ system libraries, enabling wasm and air-gapped installs. Plots are unchanged.</li>
+<h2 class="page-header" data-toc-text="3.0.0" id="ggseggordon-300">ggsegGordon 3.0.0<a class="anchor" aria-label="anchor" href="#ggseggordon-300"></a></h2>
+<ul><li>
+<code>gordon</code> is rebuilt with the current ggseg.extra pipeline as S7 <code>ggseg_atlas</code> objects; <code>region</code> now follows the label/region/display contract and <code>display</code> keeps the source spelling. Requires ggseg.formats &gt;= 0.0.4.9073. The geometry is also polished (simplified and smoothed), which makes the package markedly smaller.</li>
 </ul></div>
   </div>
 
