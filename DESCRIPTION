@@ -1,6 +1,6 @@
 Package: ggsegGordon
 Title: Gordon Atlas for the 'ggseg' Ecosystem
-Version: 2.0.2
+Version: 3.0.0
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -13,10 +13,10 @@ Encoding: UTF-8
 Depends:
     R (>= 3.5)
 Imports:
-    ggseg.formats
+    ggseg.formats (>= 0.0.4.9073)
 Suggests:
-    ggseg,
-    ggseg3d,
+    ggseg (>= 2.2.1.9042),
+    ggseg3d (>= 2.1.2.9038),
     ggplot2,
     knitr,
     rmarkdown,
@@ -24,7 +24,8 @@ Suggests:
     vdiffr
 Remotes:
     ggsegverse/ggseg,
-    ggsegverse/ggseg.formats
+    ggsegverse/ggseg.formats,
+    ggsegverse/ggseg3d
 URL: https://github.com/ggsegverse/ggsegGordon
 BugReports: https://github.com/ggsegverse/ggsegGordon/issues
 Roxygen: list(markdown = TRUE)
