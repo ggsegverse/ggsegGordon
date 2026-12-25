@@ -1,4 +1,4 @@
-# ggsegGordon 2.0.3
+# ggsegGordon 3.0.0
 
 * `gordon` is rebuilt with the current ggseg.extra pipeline as S7
   `ggseg_atlas` objects; `region` now follows the label/region/display
