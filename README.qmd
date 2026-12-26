@@ -58,6 +58,7 @@ pak::pak("ggsegverse/ggsegGordon")
 ```{r}
 #| label: gordon
 library(ggseg)
+library(ggseg.formats)
 library(ggsegGordon)
 
 plot(gordon())
