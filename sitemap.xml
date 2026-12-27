@@ -1,12 +1,12 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/LICENSE-text.html</loc></url>
-<url><loc>/LICENSE.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/ggsegGordon-package.html</loc></url>
-<url><loc>/reference/gordon.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/404.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/LICENSE-text.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/LICENSE.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/authors.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/news/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/reference/ggsegGordon-package.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/reference/gordon.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegGordon/reference/index.html</loc></url>
 </urlset>
 
