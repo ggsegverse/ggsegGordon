@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegGordon/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegGordon/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegGordon.png)](https://ggseg.r-universe.dev/ggsegGordon)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegGordon.png)](https://ggsegverse.r-universe.dev/ggsegGordon)
 <!-- badges: end -->
 
 This package contains dataset for plotting the Gordon atlas for ggseg.
@@ -19,11 +19,11 @@ resting-state correlations. *Cerebral Cortex*, 26(1), 288-303.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
