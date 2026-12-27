@@ -41,6 +41,7 @@ pak::pak("ggsegverse/ggsegGordon")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegGordon)
 
 plot(gordon())
