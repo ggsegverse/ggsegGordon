@@ -1,11 +1,11 @@
 Package: ggsegGordon
-Title: Gordon Atlas for the 'ggseg' Ecosystem
-Version: 3.0.0
+Title: Gordon Atlas for the 'ggsegverse' Ecosystem
+Version: 3.0.1
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
                     comment = c(ORCID = "0000-0002-5756-0223")))
-Description: Gordon resting-state cortical parcellation atlas for the 'ggseg'
+Description: Gordon resting-state cortical parcellation atlas for the 'ggsegverse'
     ecosystem. Provides a unified 'ggseg_atlas' object with 2D polygon
     geometry for use with 'ggseg'.
 License: MIT + file LICENSE
